@@ -36,8 +36,8 @@ Infrastructure as Code (IaC) examples that show how boolean logic controls condi
 Clone the repository:
 
 ```bash
-git clone https://github.com/<your-repo>/boolean-operators-in-azure.git
-cd boolean-operators-in-azure
+git clone https://github.com/sbkuehn/Boolean-Operators-Azure.git
+cd Boolean-Operators-Azure
 ```
 
 Run scripts locally or integrate into CI pipelines.
@@ -65,9 +65,11 @@ bash azcli/region_validation.sh
 ```bash
 az deployment group create \
   --resource-group MyRG \
-  --template-file bicep/conditional_vm.bicep \
-  --parameters environment=prod vmSku=Standard_DS2_v2
+  --template-file bicep/output_validation.bicep \
+  --parameters vmSku=Standard_DS2_v2
 ```
+
+`bicep/conditional_vm.bicep` is trimmed down to show the condition. Add an image, a network interface, plus sign-in details before you deploy that one.
 
 ---
 
