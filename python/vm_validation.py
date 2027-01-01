@@ -16,7 +16,7 @@ logging.basicConfig(
 def validate_vm(region: str, sku: str, image: str) -> bool:
     valid_region = (region == "eastus2")
     allowed_sku = (sku == "Standard_DS2_v2")
-    allowed_image = (image == "UbuntuLTS")
+    allowed_image = (image == "Ubuntu2404")
 
     logging.info(f"Region valid: {valid_region}")
     logging.info(f"SKU valid: {allowed_sku}")
@@ -27,7 +27,7 @@ def validate_vm(region: str, sku: str, image: str) -> bool:
 if __name__ == "__main__":
     region = "eastus2"
     sku = "Standard_DS2_v2"
-    image = "UbuntuLTS"
+    image = "Ubuntu2404"
 
     if validate_vm(region, sku, image):
         logging.info("Validation passed. VM ready for deployment.")
